@@ -1,4 +1,6 @@
-Welcome to the FinancialNewsAggregator wiki!
+
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/c320798a-349b-4760-9156-d51ff4cb9abe" />
+[text](url)Welcome to the FinancialNewsAggregator wiki!
 🧠 Core Data Sources & APIs
 1. CNBC
 •	RSS Feeds: Available for various sections like U.S., World, Asia, Europe, etc.
